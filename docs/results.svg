@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="322" viewBox="0 0 1080 322" font-family="Arial, Helvetica, sans-serif" fill="#172c40">
+<title>Field extraction across eight drafts and decisions on the four clean drafts</title>
+<rect width="1080" height="322" fill="#f7f9fb"/>
+<text x="28" y="38" fill="#172c40" font-size="21" font-weight="700" text-anchor="start">Grouping</text>
+<text x="212" y="38" fill="#172c40" font-size="21" font-weight="700" text-anchor="start">Present fields correct</text>
+<text x="597" y="38" fill="#172c40" font-size="21" font-weight="700" text-anchor="start">Clean draft decisions</text>
+<text x="28" y="70" fill="#526378" font-size="17" font-weight="400" text-anchor="start">Calls per draft</text>
+<text x="212" y="70" fill="#526378" font-size="17" font-weight="400" text-anchor="start">All eight drafts</text>
+<text x="644" y="70" fill="#526378" font-size="17" font-weight="400" text-anchor="middle">Online</text>
+<text x="749" y="70" fill="#526378" font-size="17" font-weight="400" text-anchor="middle">Meetup</text>
+<text x="854" y="70" fill="#526378" font-size="17" font-weight="400" text-anchor="middle">Forum</text>
+<text x="959" y="70" fill="#526378" font-size="17" font-weight="400" text-anchor="middle">Camp</text>
+<text x="1030" y="70" fill="#526378" font-size="17" font-weight="400" text-anchor="middle">Pass</text>
+<rect x="28" y="85" width="1024" height="1" rx="0" fill="#d7dee7"/>
+<text x="28" y="122" fill="#172c40" font-size="21" font-weight="700" text-anchor="start">A   Joint</text>
+<text x="28" y="144" fill="#526378" font-size="16" font-weight="400" text-anchor="start">1 call</text>
+<rect x="212" y="114" width="250" height="18" rx="3" fill="#dce3ed"/>
+<rect x="212" y="114" width="204.17" height="18" rx="3" fill="#2360a1"/>
+<text x="478" y="122" fill="#172c40" font-size="21" font-weight="700" text-anchor="start">49/60</text>
+<text x="478" y="144" fill="#526378" font-size="16" font-weight="400" text-anchor="start">81.7%</text>
+<rect x="596" y="105" width="96" height="39" rx="5" fill="#fae4d9"/>
+<text x="644" y="131" fill="#913713" font-size="18" font-weight="700" text-anchor="middle">Reject</text>
+<rect x="701" y="105" width="96" height="39" rx="5" fill="#cef1e5"/>
+<text x="749" y="131" fill="#075847" font-size="18" font-weight="700" text-anchor="middle">Pass</text>
+<rect x="806" y="105" width="96" height="39" rx="5" fill="#fae4d9"/>
+<text x="854" y="131" fill="#913713" font-size="18" font-weight="700" text-anchor="middle">Reject</text>
+<rect x="911" y="105" width="96" height="39" rx="5" fill="#fae4d9"/>
+<text x="959" y="131" fill="#913713" font-size="18" font-weight="700" text-anchor="middle">Reject</text>
+<text x="1030" y="131" fill="#172c40" font-size="20" font-weight="700" text-anchor="middle">1/4</text>
+<rect x="28" y="161" width="1024" height="1" rx="0" fill="#d7dee7"/>
+<text x="28" y="198" fill="#172c40" font-size="21" font-weight="700" text-anchor="start">B   Mixed</text>
+<text x="28" y="220" fill="#526378" font-size="16" font-weight="400" text-anchor="start">3 calls</text>
+<rect x="212" y="190" width="250" height="18" rx="3" fill="#dce3ed"/>
+<rect x="212" y="190" width="175.0" height="18" rx="3" fill="#2360a1"/>
+<text x="478" y="198" fill="#172c40" font-size="21" font-weight="700" text-anchor="start">42/60</text>
+<text x="478" y="220" fill="#526378" font-size="16" font-weight="400" text-anchor="start">70.0%</text>
+<rect x="596" y="181" width="96" height="39" rx="5" fill="#e6e8ee"/>
+<text x="644" y="207" fill="#454e66" font-size="18" font-weight="700" text-anchor="middle">Invalid</text>
+<rect x="701" y="181" width="96" height="39" rx="5" fill="#fae4d9"/>
+<text x="749" y="207" fill="#913713" font-size="18" font-weight="700" text-anchor="middle">Reject</text>
+<rect x="806" y="181" width="96" height="39" rx="5" fill="#fae4d9"/>
+<text x="854" y="207" fill="#913713" font-size="18" font-weight="700" text-anchor="middle">Reject</text>
+<rect x="911" y="181" width="96" height="39" rx="5" fill="#fae4d9"/>
+<text x="959" y="207" fill="#913713" font-size="18" font-weight="700" text-anchor="middle">Reject</text>
+<text x="1030" y="207" fill="#172c40" font-size="20" font-weight="700" text-anchor="middle">0/4</text>
+<rect x="28" y="237" width="1024" height="1" rx="0" fill="#d7dee7"/>
+<text x="28" y="274" fill="#172c40" font-size="21" font-weight="700" text-anchor="start">C   Related</text>
+<text x="28" y="296" fill="#526378" font-size="16" font-weight="400" text-anchor="start">3 calls</text>
+<rect x="212" y="266" width="250" height="18" rx="3" fill="#dce3ed"/>
+<rect x="212" y="266" width="225.0" height="18" rx="3" fill="#2360a1"/>
+<text x="478" y="274" fill="#172c40" font-size="21" font-weight="700" text-anchor="start">54/60</text>
+<text x="478" y="296" fill="#526378" font-size="16" font-weight="400" text-anchor="start">90.0%</text>
+<rect x="596" y="257" width="96" height="39" rx="5" fill="#fae4d9"/>
+<text x="644" y="283" fill="#913713" font-size="18" font-weight="700" text-anchor="middle">Reject</text>
+<rect x="701" y="257" width="96" height="39" rx="5" fill="#cef1e5"/>
+<text x="749" y="283" fill="#075847" font-size="18" font-weight="700" text-anchor="middle">Pass</text>
+<rect x="806" y="257" width="96" height="39" rx="5" fill="#fae4d9"/>
+<text x="854" y="283" fill="#913713" font-size="18" font-weight="700" text-anchor="middle">Reject</text>
+<rect x="911" y="257" width="96" height="39" rx="5" fill="#cef1e5"/>
+<text x="959" y="283" fill="#075847" font-size="18" font-weight="700" text-anchor="middle">Pass</text>
+<text x="1030" y="283" fill="#172c40" font-size="20" font-weight="700" text-anchor="middle">2/4</text>
+</svg>
